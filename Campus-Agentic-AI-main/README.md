@@ -191,4 +191,4 @@ This project — the **Campus Multi-Agent AI Assistant** — is submitted as a c
 
 ## © Ownership
 
-**All rights and ownership of this project belong to Mohammed Adil Ahmed Shareef.**
+**All rights and ownership of this project belong to Vamshi.**
